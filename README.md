@@ -25,6 +25,8 @@
 - 🎵 **Fon saqlanadi**: musiqa va effektlar o‘chmaydi
 - 🌍 **40+ til**: o‘zbek, qozoq, qirg‘iz, tojik, turkman, qoraqalpoq, rus, ingliz, turk…
 - 🧩 **Uzun videolar**: ~5 daqiqalik qismlarga bo‘lib ishlanadi, har bir tayyor qism darhol ko‘rinadi
+- 👥 **Har bir gapiruvchi o‘z ovozida** (PRO)
+- ⚡ **Fonsiz rejim**: faqat ovoz kerak bo‘lsa — ~3 barobar tezroq
 
 ### O‘rnatish
 | Kompyuter | Fayl |
@@ -44,13 +46,22 @@
 3. **Sozlamalar** → Replicate API kalitini ulang ([kalit olish](https://replicate.com/account/api-tokens))
 4. **Yangi loyiha** → video → til → ovoz → **Dublyajni boshlash**
 
+### Rejimlar
+| Rejim | Nima qiladi | Tarif |
+|---|---|---|
+| **Avtomatik** | Tarjima va ovoz avtomatik, bitta ovozda | Oddiy / PRO |
+| **Qo‘lda** | Tarjimani ChatGPT/Gemini/Claude’da, ovozni AI Studio/ElevenLabs’da o‘zingiz qilasiz — qolganini Dublix | Oddiy / PRO |
+| **Har bir gapiruvchi o‘z ovozida** | Har bir odamning asl ovozini eshitib, unga mos ovoz tanlaysiz | faqat PRO |
+
 | Tarif | Narx |
 |---|---|
-| 1 hafta | 20 000 so‘m |
-| 1 oy | 50 000 so‘m |
-| 3 oy | 100 000 so‘m |
+| Oddiy · 1 hafta | 20 000 so‘m |
+| Oddiy · 1 oy | 50 000 so‘m |
+| Oddiy · 3 oy | 100 000 so‘m |
+| ⭐ PRO · 1 hafta | 50 000 so‘m |
+| ⭐ PRO · 1 oy | 200 000 so‘m |
 
-Barcha tariflarda VIP dublyaj bor. Narxlarning eng so‘nggisi botda ko‘rsatiladi.
+Barcha tariflarda VIP dublyaj bor. Eng so‘nggi narxlar botda. 📢 Yangiliklar: [kanalimiz](https://t.me/+ZQJXvVtell8xNTQ6)
 
 ---
 
