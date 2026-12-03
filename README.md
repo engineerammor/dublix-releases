@@ -35,10 +35,23 @@
 | Mac (M1/M2/M3/M4) | `Dublix_..._aarch64.dmg` |
 | Mac (Intel) | `Dublix_..._x64.dmg` |
 
-**Mac:** `.dmg` ni oching → Dublix’ni **Applications** ga torting → o‘ng tugma → **Open** → **Open**.
-“Can’t be opened” chiqsa: **System Settings → Privacy & Security → Open Anyway**.
+Mac'ingiz qaysi: ** → About This Mac** → *Chip: Apple M…* bo‘lsa `aarch64`, *Intel* bo‘lsa `x64`.
 
-**Windows:** “Windows protected your PC” chiqsa → **More info → Run anyway**.
+#### ⚠️ Birinchi ochishdagi ogohlantirishlar (faqat bir marta)
+Dublix pullik sertifikat bilan imzolanmagan — shuning uchun tizim ogohlantiradi. Bu odatiy holat.
+
+**Windows**
+1. Brauzer *“odatda yuklab olinmaydi”* desa: **⋯ → Keep (Saqlash) → Keep anyway**.
+2. O‘rnatuvchida **“Windows protected your PC”** chiqsa: **More info → Run anyway**.
+3. Administrator paroli kerak emas. Kamdan-kam antivirus `yt-dlp.exe` ni o‘chirsa: **Windows Security → Virus & threat protection → Protection history → Allow on device**.
+
+**Mac**
+1. `.dmg` → Dublix’ni **Applications** ga torting → oching.
+2. **“Apple could not verify…”** chiqsa: **Done** → ** → System Settings → Privacy & Security → Open Anyway** → parol.
+3. Yoki Terminal’da (bu *“damaged”* xabarini ham tuzatadi):
+   ```
+   xattr -dr com.apple.quarantine /Applications/Dublix.app
+   ```
 
 ### Boshlash
 1. Telegram bot **[@dublix_uz_bot](https://t.me/dublix_uz_bot)** da akkaunt oching va obuna oling
@@ -76,7 +89,8 @@ Barcha tariflarda VIP dublyaj bor. Eng so‘nggi narxlar botda. 📢 Yangiliklar
 - 🌍 40+ языков, включая языки Центральной Азии
 
 **Установка:** Windows — `x64-setup.exe`; Mac M1–M4 — `aarch64.dmg`; Mac Intel — `x64.dmg`.
-На Mac: перетащите в **Applications** → правый клик → **Открыть**. На Windows: **Подробнее → Выполнить в любом случае**.
+- **Windows:** при «Система Windows защитила ваш компьютер» → **Подробнее → Выполнить в любом случае**.
+- **Mac:** перетащите в **Программы**; при «Apple не удалось проверить…» → **Системные настройки → Конфиденциальность и безопасность → Всё равно открыть**. Или в Терминале: `xattr -dr com.apple.quarantine /Applications/Dublix.app`.
 
 **Начало:** аккаунт и подписка — в боте **[@dublix_uz_bot](https://t.me/dublix_uz_bot)** → вход в приложение → Настройки → ключ Replicate → Новый проект.
 
@@ -93,7 +107,8 @@ Barcha tariflarda VIP dublyaj bor. Eng so‘nggi narxlar botda. 📢 Yangiliklar
 - 🌍 40+ languages, including Central Asian languages
 
 **Install:** Windows — `x64-setup.exe`; Mac M1–M4 — `aarch64.dmg`; Mac Intel — `x64.dmg`.
-On Mac: drag to **Applications** → right-click → **Open**. On Windows: **More info → Run anyway**.
+- **Windows:** on “Windows protected your PC” → **More info → Run anyway**.
+- **Mac:** drag to **Applications**; on “Apple could not verify…” → **System Settings → Privacy & Security → Open Anyway**. Or in Terminal: `xattr -dr com.apple.quarantine /Applications/Dublix.app`.
 
 **Get started:** account and subscription in **[@dublix_uz_bot](https://t.me/dublix_uz_bot)** → sign in → Settings → Replicate key → New project.
 
